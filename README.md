@@ -111,13 +111,21 @@ Kein Cloud-Dienst? Dann einen Ordner auf einem USB-Stick oder einer zweiten Fest
 
 ## Browser
 
-| Browser | App | Cloud-Sync / Sicherungsdateien |
+| Gerät / Browser | App | Abgleich mit anderen Geräten |
 |---|---|---|
-| **Chrome, Edge** (Windows, Linux, macOS) | ✅ | ✅ |
-| Firefox, Brave | ✅ | ❌ – nur Sicherungen im Browser und „Kopie herunterladen“ |
-| Safari, Handy-Browser | ✅ (wenig getestet) | ❌ |
+| **Chrome, Edge** (Windows, Linux, Mac) | ✅ per Doppelklick | ✅ automatisch über den Cloud-Ordner |
+| **Safari am Mac** | ✅ | ✅ „Abgleich per Datei“ (ein Klick, siehe unten) |
+| Firefox, Brave | ✅ | ✅ „Abgleich per Datei“ |
+| **iPhone / iPad** | ✅ über die [Web-App](https://darkaivisions.github.io/arbeitszeit/) → *Teilen → Zum Home-Bildschirm* | ✅ „Abgleich per Datei“ |
 
-Ohne Ordnerzugriff liegen die Daten **nur im Browser**. Browserdaten löschen oder ein neuer PC bedeutet dann Datenverlust – bitte regelmäßig über *Einstellungen → Kopie herunterladen* sichern.
+### Apple-Geräte
+
+- **Mac:** Mit Chrome oder Edge funktioniert alles automatisch, auch mit **iCloud Drive**. Den Sync-Ordner im Finder per Rechtsklick auf **„Immer auf diesem Mac behalten“** stellen, sonst lagert macOS die Datei aus. Ein Doppelklick öffnet meist Safari: besser *Rechtsklick → Öffnen mit → Chrome*.
+- **Safari am Mac:** Safari erlaubt keinen dauerhaften Ordnerzugriff. Abgeglichen wird deshalb per Datei: *Einstellungen → Cloud-Sync → „Cloud-Datei abgleichen …“*, `arbeitszeit-sync.json` aus dem Cloud-Ordner wählen und die heruntergeladene Datei zurücklegen (alte ersetzen). Tipp: Safari → Einstellungen → Allgemein → „Speicherort für Downloads: Bei jedem Download fragen“. Erlaubt Safari einer per Doppelklick geöffneten Datei keinen Speicher, erklärt die App beim Start, was zu tun ist.
+- **iPhone / iPad:** Aus der Dateien-App geöffnet, zeigt iOS die Datei nur als Vorschau, ohne Speicher. Deshalb gibt es die [Web-App](https://darkaivisions.github.io/arbeitszeit/): in Safari öffnen → *Teilen → Zum Home-Bildschirm*. Sie läuft dann offline, und die Daten bleiben auf dem Gerät. Abgleich per Datei über *Teilen → In Dateien sichern*.
+- Tastenkürzel am Mac: **⌥M** (Minimal-Ansicht), **⌘B** (Seitenleiste).
+
+Wer gar keinen Abgleich nutzt, hat die Daten **nur im Browser**. Browserdaten löschen oder ein neuer PC bedeutet dann Datenverlust – bitte regelmäßig über *Einstellungen → Kopie herunterladen* sichern.
 
 ---
 
@@ -141,8 +149,8 @@ Ohne Ordnerzugriff liegen die Daten **nur im Browser**. Browserdaten löschen od
 
 | Kürzel | Funktion |
 |---|---|
-| `Alt` + `M` | Minimal-Ansicht ein/aus |
-| `Strg` + `B` | Seitenleiste ein-/ausklappen |
+| `Alt` + `M` (Mac: `⌥` + `M`) | Minimal-Ansicht ein/aus |
+| `Strg` + `B` (Mac: `⌘` + `B`) | Seitenleiste ein-/ausklappen |
 | `Enter` | im Einrichtungsassistenten: weiter |
 | `Enter` / Pfeiltasten / `Tab` | im Projekt-Stundenzettel: zum nächsten Feld |
 
