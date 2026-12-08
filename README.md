@@ -1,0 +1,165 @@
+# Arbeitszeiterfassung
+
+**Zeiterfassung, Überstunden und Projektstunden – in einer einzigen HTML-Datei.**
+Keine Installation, kein Server, kein Konto. Datei herunterladen, doppelklicken, loslegen.
+
+![Dashboard](screenshots/dashboard-dunkel.png)
+
+> Alle Screenshots zeigen erfundene Demo-Daten.
+
+---
+
+## Inhalt
+
+- [Schnellstart](#schnellstart)
+- [Funktionen](#funktionen)
+- [Screenshots](#screenshots)
+- [Cloud-Sync zwischen mehreren PCs](#cloud-sync-zwischen-mehreren-pcs)
+- [Datenschutz & Sicherheit](#datenschutz--sicherheit)
+- [Browser](#browser)
+- [Rechenregeln](#rechenregeln)
+- [Tastenkürzel](#tastenkürzel)
+- [Häufige Fragen](#häufige-fragen)
+
+---
+
+## Schnellstart
+
+1. **[`Arbeitszeiterfassung.html`](Arbeitszeiterfassung.html) herunterladen** (Button „Download raw file“) und an einem festen Ort speichern, z. B. `Dokumente`.
+2. **Doppelklick** – die App öffnet sich im Browser. Empfohlen: **Google Chrome** oder **Microsoft Edge**.
+3. Der **Einrichtungsassistent** führt durch Bundesland, Wochenarbeitszeit, Urlaub, Speicherort (Cloud-Ordner), optionales Passwort und Design.
+
+Fertig. Alles läuft offline; Feiertage bis 2100 und Schulferien aller Bundesländer sind eingebaut.
+
+**Update:** Neue Version herunterladen und die alte Datei **am selben Ort** ersetzen – deine Daten bleiben erhalten.
+
+---
+
+## Funktionen
+
+**Erfassen**
+- **Stempeluhr**: Kommen → Pause (beliebig oft) → Gehen. Ohne gestempelte Pause gilt die Standardpause; Hinweis, wenn laut Arbeitszeitgesetz noch Pause fehlt.
+- **Monatsansicht** wie eine Tabelle: Beginn, Ende, Pause → Ist, Soll, Saldo, Wochen- (KW) und Monatssummen – automatisch.
+- Tagesarten: Arbeit, Urlaub, Krank, Krank mit Kind, Feiertag, Überstundenabbau, Frei.
+- **Projektstunden**: Wochen-Stundenzettel (Eingabe `2`, `1,5`, `1:30`, `90m`), Kunde und Stundenbudget pro Projekt, Abgleich mit der Arbeitszeit („noch nicht zugeordnet“).
+
+**Auswerten**
+- **Dashboard**: Gesamtsaldo, Saldo Jahr/Monat/Woche, Resturlaub, Krankheitstage, Plus-/Minusstunden pro Woche oder Monat.
+- **Projekte im Verhältnis zur Arbeitszeit**: gestapeltes Diagramm, Anteile, Budget-Fortschritt.
+- **Jahreskalender** mit Feiertagen, Schulferien, Urlaub und Krankheit.
+- **Export** als Excel (ein Blatt pro Monat, Projektmonat) und als Sicherungsdatei.
+- **Import** bestehender Tabellen (`.ods`, `.xlsx`).
+
+**Bedienung**
+- **Minimal-Ansicht**: nur das Wesentliche – große Uhr, runde Stempel-Knöpfe, voraussichtlicher Feierabend, Woche und Saldo.
+- **10 Designs** + „Automatisch“ (Hell/Dunkel des Systems), dezente Animationen (abschaltbar).
+- Einklappbare Seitenleiste, funktioniert auch am Handy-Bildschirm.
+- **Bundesland wählbar**: gesetzliche Feiertage aller 16 Länder (2000–2100) und Schulferien (aktualisierbar, manuell ergänzbar).
+
+**Sicherheit der Daten**
+- Jede Eingabe wird **sofort gespeichert** – es gibt keinen Speichern-Knopf.
+- **Automatische Sicherungen** mit Versionsverlauf; vor jedem Laden, Import oder Löschen wird der aktuelle Stand gesichert.
+- **Cloud-Sync** über den Ordner von OneDrive, Dropbox, Google Drive, Nextcloud …
+- **Verschlüsselung** (AES-256) für alles, was die App verlässt.
+
+---
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Dashboard hell](screenshots/dashboard-hell.png) **Dashboard** (Design „Hell“) | ![Monatsansicht](screenshots/monat.png) **Monatsansicht** (Design „Papier“) |
+| ![Projekte](screenshots/projekte.png) **Projekt-Auswertung** (Design „Ozean“) | ![Jahreskalender](screenshots/jahreskalender.png) **Jahreskalender** (Design „Wald“) |
+| ![Minimal](screenshots/minimal.png) **Minimal-Ansicht** | ![Minimal Neon](screenshots/minimal-neon.png) **Minimal-Ansicht** (Design „Neon“) |
+| ![Einrichtung](screenshots/einrichtung.png) **Einrichtungsassistent** | ![Cloud-Sync](screenshots/cloud-sync.png) **Cloud-Sync** |
+
+**Alle 10 Designs**
+
+![Designs](screenshots/themes.png)
+
+**Am Handy** (volle Ansicht und Minimal-Ansicht)
+
+<img src="screenshots/handy.png" alt="Handy-Ansicht" width="520">
+
+---
+
+## Cloud-Sync zwischen mehreren PCs
+
+Die App verbindet sich **nicht selbst** mit dem Internet. Stattdessen nutzt sie den Ordner, den dein Cloud-Programm ohnehin synchronisiert:
+
+1. Im Cloud-Ordner (OneDrive, Dropbox, Google Drive, Nextcloud, MagentaCLOUD …) einen Unterordner anlegen, z. B. `Arbeitszeit`.
+2. In der App: *Einstellungen → Cloud-Sync → „Cloud-Ordner wählen …“* (oder im Einrichtungsassistenten) und diesen Ordner wählen.
+3. Auf jedem weiteren PC denselben Ordner wählen – die Daten werden zusammengeführt.
+
+Die App legt dort `arbeitszeit-sync.json` und den Unterordner `Sicherungen/` ab. Der Abgleich läuft automatisch (eigene Änderungen nach wenigen Sekunden, fremde alle 30 Sekunden).
+Änderungen werden **pro Tag zusammengeführt**, nicht überschrieben. Vor jeder Übernahme wird gesichert, und wenn ein Abgleich viele Einträge löschen würde, fragt die App vorher nach.
+
+Kein Cloud-Dienst? Dann einen Ordner auf einem USB-Stick oder einer zweiten Festplatte wählen.
+
+---
+
+## Datenschutz & Sicherheit
+
+- **Deine Daten bleiben bei dir**: Sie liegen im Browser deines PCs und – wenn gewählt – in deinem eigenen Cloud-Ordner. Es gibt keinen Server, kein Tracking, keine Werbung.
+- Die App geht nur ins Internet, wenn du in den Einstellungen ausdrücklich **„Kalenderdaten aktualisieren“** klickst (Schulferien von der [OpenHolidays API](https://www.openholidaysapi.org/)).
+- **Verschlüsselung (optional, empfohlen):** Mit einem Passwort werden Cloud-Datei, Sicherungsdateien und Exporte verschlüsselt (AES-256-GCM, PBKDF2-SHA-256 mit 600 000 Runden, nur die Web-Crypto-API des Browsers). Verschlüsselte Dateien enden auf `.enc`.
+
+> ⚠ **Das Passwort kann niemand wiederherstellen.** Wer es vergisst, kann verschlüsselte Exporte, Sicherungen und die Cloud-Datei nicht mehr öffnen. Die App lässt das Passwort erst setzen, wenn du das bestätigt hast.
+
+---
+
+## Browser
+
+| Browser | App | Cloud-Sync / Sicherungsdateien |
+|---|---|---|
+| **Chrome, Edge** (Windows, Linux, macOS) | ✅ | ✅ |
+| Firefox, Brave | ✅ | ❌ – nur Sicherungen im Browser und „Kopie herunterladen“ |
+| Safari, Handy-Browser | ✅ (wenig getestet) | ❌ |
+
+Ohne Ordnerzugriff liegen die Daten **nur im Browser**. Browserdaten löschen oder ein neuer PC bedeutet dann Datenverlust – bitte regelmäßig über *Einstellungen → Kopie herunterladen* sichern.
+
+---
+
+## Rechenregeln
+
+| Tagesart | Soll | Ist |
+|---|---|---|
+| Arbeit | Wochentags-Soll (z. B. Mo–Do 8:00, Fr 7:00), an Feiertagen 0 | (Ende − Beginn) − Pause |
+| Urlaub, Krank, Krank mit Kind, Feiertag | Wochentags-Soll | = Soll (Saldo 0) |
+| Überstundenabbau | Wochentags-Soll | 0 (Saldo = −Soll) |
+| Frei (ohne Soll) | 0 | erfasste Zeit |
+
+- Vergangene Arbeitstage ohne Eintrag werden als „offen“ markiert und zählen nicht.
+- Der laufende Tag zählt erst nach „Gehen“ in den Saldo.
+- Arbeit an einem Feiertag ist komplett Plus.
+- Hinweise nach Arbeitszeitgesetz: Pause unter 30 min bei mehr als 6 h, unter 45 min bei mehr als 9 h, Arbeitszeit über 10 h.
+
+---
+
+## Tastenkürzel
+
+| Kürzel | Funktion |
+|---|---|
+| `Alt` + `M` | Minimal-Ansicht ein/aus |
+| `Strg` + `B` | Seitenleiste ein-/ausklappen |
+| `Enter` | im Einrichtungsassistenten: weiter |
+| `Enter` / Pfeiltasten / `Tab` | im Projekt-Stundenzettel: zum nächsten Feld |
+
+---
+
+## Häufige Fragen
+
+**Wo sind meine Daten gespeichert?**
+Im Browser (IndexedDB) auf deinem PC – und zusätzlich in deinem Cloud-Ordner, wenn du einen gewählt hast.
+
+**Ich habe einen neuen PC. Wie bekomme ich meine Daten?**
+Mit Cloud-Sync: Datei öffnen, im Assistenten denselben Cloud-Ordner wählen. Ohne: auf dem alten PC *Kopie herunterladen*, auf dem neuen *Sicherungsdatei laden …*.
+
+**Ich habe mich vertippt / etwas gelöscht.**
+*Einstellungen → Speichern & Sicherungen*: jeden früheren Stand per Klick wiederherstellen.
+
+**Kann ich meine alte Excel-/LibreOffice-Tabelle übernehmen?**
+Ja – im Assistenten „Excel-/LibreOffice-Datei übernehmen“ oder unter *Einstellungen → Import aus Excel / LibreOffice*. Vorher wird automatisch gesichert.
+
+**Ersetzt die App eine offizielle Zeiterfassung meines Arbeitgebers?**
+Nein. Sie ist ein persönliches Werkzeug; maßgeblich sind die Vorgaben deines Arbeitgebers.

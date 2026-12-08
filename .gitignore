@@ -1,0 +1,14 @@
+# Persönliche Daten gehören nicht ins Repository
+*.ods
+*.xlsx
+*.xls
+*.csv
+*.json
+*.enc
+arbeitszeit-*
+Sicherungen/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
