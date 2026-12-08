@@ -20,6 +20,7 @@ Keine Installation, kein Server, kein Konto. Datei herunterladen, doppelklicken,
 - [Rechenregeln](#rechenregeln)
 - [Tastenkürzel](#tastenkürzel)
 - [Häufige Fragen](#häufige-fragen)
+- [Lizenz](#lizenz)
 
 ---
 
@@ -163,3 +164,9 @@ Ja – im Assistenten „Excel-/LibreOffice-Datei übernehmen“ oder unter *Ein
 
 **Ersetzt die App eine offizielle Zeiterfassung meines Arbeitgebers?**
 Nein. Sie ist ein persönliches Werkzeug; maßgeblich sind die Vorgaben deines Arbeitgebers.
+
+---
+
+## Lizenz
+
+[MIT](LICENSE) – frei nutzbar, veränderbar und weitergebbar, ohne Gewähr.
