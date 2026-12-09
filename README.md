@@ -2,7 +2,7 @@
 
 🇬🇧 English · 🇩🇪 [Deutsche Version](README.de.md)
 
-> **Two repositories:** this private one holds the single-file app, documentation and screenshots. The public repository [`arbeitszeiterfassung-web`](https://github.com/darkaivisions/arbeitszeiterfassung-web) only serves the [web app for iPhone/iPad](https://darkaivisions.github.io/arbeitszeiterfassung-web/) via GitHub Pages. Neither contains any personal data.
+> **Two repositories:** this one holds the single-file app, documentation and screenshots. The repository [`arbeitszeiterfassung-web`](https://github.com/darkaivisions/arbeitszeiterfassung-web) only serves the [web app for iPhone/iPad](https://darkaivisions.github.io/arbeitszeiterfassung-web/) via GitHub Pages. Neither contains any personal data.
 
 **Working hours, overtime and project hours in a single HTML file.**
 No installation, no server, no account. Download the file, double-click it, and start tracking.
