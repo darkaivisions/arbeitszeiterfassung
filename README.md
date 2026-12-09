@@ -2,6 +2,8 @@
 
 🇬🇧 English · 🇩🇪 [Deutsche Version](README.de.md)
 
+> **Two repositories:** this private one holds the single-file app, documentation and screenshots. The public repository [`arbeitszeiterfassung-web`](https://github.com/darkaivisions/arbeitszeiterfassung-web) only serves the [web app for iPhone/iPad](https://darkaivisions.github.io/arbeitszeiterfassung-web/) via GitHub Pages. Neither contains any personal data.
+
 **Working hours, overtime and project hours in a single HTML file.**
 No installation, no server, no account. Download the file, double-click it, and start tracking.
 
@@ -121,7 +123,7 @@ No cloud service? Choose a folder on a USB stick or a second drive instead.
 | **Chrome, Edge** (Windows, Linux, Mac) | ✅ by double-click | ✅ automatically via the cloud folder |
 | **Safari on Mac** | ✅ | ✅ “sync via file” (one click, see below) |
 | Firefox, Brave | ✅ | ✅ “sync via file” |
-| **iPhone / iPad** | ✅ via the [web app](https://darkaivisions.github.io/arbeitszeit/) → *Share → Add to Home Screen* | ✅ “sync via file” |
+| **iPhone / iPad** | ✅ via the [web app](https://darkaivisions.github.io/arbeitszeiterfassung-web/) → *Share → Add to Home Screen* | ✅ “sync via file” |
 
 ### Apple devices
 
@@ -132,7 +134,7 @@ No cloud service? Choose a folder on a USB stick or a second drive instead.
   3. Put the downloaded file back, replacing the old one.
 
   Tip: in Safari, go to Settings → General and set “File download location” to “Ask for each download”. If Safari doesn’t allow storage for a double-clicked file, the app explains what to do on start-up.
-- **iPhone / iPad:** iOS opens files from the Files app only as a preview, without storage. That’s why there is a [web app](https://darkaivisions.github.io/arbeitszeit/): open it in Safari and choose *Share → Add to Home Screen*. It then works offline and your data stays on the device. To sync via file, use *Share → Save to Files*.
+- **iPhone / iPad:** iOS opens files from the Files app only as a preview, without storage. That’s why there is a [web app](https://darkaivisions.github.io/arbeitszeiterfassung-web/): open it in Safari and choose *Share → Add to Home Screen*. It then works offline and your data stays on the device. To sync via file, use *Share → Save to Files*.
 - Mac shortcuts: **⌥M** toggles the minimal view and **⌘B** toggles the sidebar.
 
 If you don’t sync at all, your data exists **only in the browser**. Clearing browser data or switching to a new PC means losing it, so please back up regularly via *Settings → Download copy*.
