@@ -1,67 +1,72 @@
-# Arbeitszeiterfassung
+# Time Tracking (Arbeitszeiterfassung)
 
-**Zeiterfassung, Überstunden und Projektstunden – in einer einzigen HTML-Datei.**
-Keine Installation, kein Server, kein Konto. Datei herunterladen, doppelklicken, loslegen.
+🇬🇧 English · 🇩🇪 [Deutsche Version](README.de.md)
 
-![Dashboard](screenshots/dashboard-dunkel.png)
+**Working hours, overtime and project hours in a single HTML file.**
+No installation, no server, no account. Download the file, double-click it, and start tracking.
 
-> Alle Screenshots zeigen erfundene Demo-Daten.
+![Dashboard](screenshots/en/dashboard-dark.png)
+
+> All screenshots show made-up demo data.
+> The app is built for **Germany**: public and school holidays of the 16 federal states, and hints based on the German Working Hours Act (ArbZG). The interface is available in **English and German**.
 
 ---
 
-## Inhalt
+## Contents
 
-- [Schnellstart](#schnellstart)
-- [Funktionen](#funktionen)
+- [Quick start](#quick-start)
+- [Features](#features)
 - [Screenshots](#screenshots)
-- [Cloud-Sync zwischen mehreren PCs](#cloud-sync-zwischen-mehreren-pcs)
-- [Datenschutz & Sicherheit](#datenschutz--sicherheit)
-- [Browser](#browser)
-- [Rechenregeln](#rechenregeln)
-- [Tastenkürzel](#tastenkürzel)
-- [Häufige Fragen](#häufige-fragen)
-- [Lizenz](#lizenz)
+- [Cloud sync between several PCs](#cloud-sync-between-several-pcs)
+- [Privacy & security](#privacy--security)
+- [Browsers](#browsers)
+- [Calculation rules](#calculation-rules)
+- [Keyboard shortcuts](#keyboard-shortcuts)
+- [FAQ](#faq)
+- [License](#license)
 
 ---
 
-## Schnellstart
+## Quick start
 
-1. **[`Arbeitszeiterfassung.html`](Arbeitszeiterfassung.html) herunterladen** (Button „Download raw file“) und an einem festen Ort speichern, z. B. `Dokumente`.
-2. **Doppelklick** – die App öffnet sich im Browser. Empfohlen: **Google Chrome** oder **Microsoft Edge**.
-3. Der **Einrichtungsassistent** führt durch Bundesland, Wochenarbeitszeit, Urlaub, Speicherort (Cloud-Ordner), optionales Passwort und Design.
+1. **Download [`Arbeitszeiterfassung.html`](Arbeitszeiterfassung.html)** (use the “Download raw file” button) and save it somewhere permanent, e.g. `Documents`.
+2. **Double-click it** to open the app in your browser. **Google Chrome** or **Microsoft Edge** are recommended.
+3. The **setup assistant** guides you through federal state, weekly hours, vacation, storage location (cloud folder), an optional password and the theme.
 
-Fertig. Alles läuft offline; Feiertage bis 2100 und Schulferien aller Bundesländer sind eingebaut.
+Everything runs offline. Public holidays up to 2100 and school holidays for all federal states are built in.
 
-**Update:** Neue Version herunterladen und die alte Datei **am selben Ort** ersetzen – deine Daten bleiben erhalten.
+**Language:** The app follows your browser language. You can switch it under *Settings → Theme → Sprache / Language*.
+
+**Updating:** Download the new version and replace the old file **in the same place**. Your data is kept.
 
 ---
 
-## Funktionen
+## Features
 
-**Erfassen**
-- **Stempeluhr**: Kommen → Pause (beliebig oft) → Gehen. Ohne gestempelte Pause gilt die Standardpause; Hinweis, wenn laut Arbeitszeitgesetz noch Pause fehlt.
-- **Monatsansicht** wie eine Tabelle: Beginn, Ende, Pause → Ist, Soll, Saldo, Wochen- (KW) und Monatssummen – automatisch.
-- Tagesarten: Arbeit, Urlaub, Krank, Krank mit Kind, Feiertag, Überstundenabbau, Frei.
-- **Projektstunden**: Wochen-Stundenzettel (Eingabe `2`, `1,5`, `1:30`, `90m`), Kunde und Stundenbudget pro Projekt, Abgleich mit der Arbeitszeit („noch nicht zugeordnet“).
+**Tracking**
+- **Time clock**: clock in, take breaks (as many as you like), clock out. If you don’t record a break, the default break applies. The app warns you when the Working Hours Act requires more break time.
+- **Month view** laid out like a spreadsheet: start, end and break give actual, target and balance, with weekly and monthly totals calculated automatically.
+- Day types: work, vacation, sick, sick (child), public holiday, overtime reduction, off.
+- **Project hours**: weekly timesheet (input `2`, `1.5`, `1:30`, `90m`), client and hour budget per project, and a check against your working time (“not yet assigned”).
 
-**Auswerten**
-- **Dashboard**: Gesamtsaldo, Saldo Jahr/Monat/Woche, Resturlaub, Krankheitstage, Plus-/Minusstunden pro Woche oder Monat.
-- **Projekte im Verhältnis zur Arbeitszeit**: gestapeltes Diagramm, Anteile, Budget-Fortschritt.
-- **Jahreskalender** mit Feiertagen, Schulferien, Urlaub und Krankheit.
-- **Export** als Excel (ein Blatt pro Monat, Projektmonat) und als Sicherungsdatei.
-- **Import** bestehender Tabellen (`.ods`, `.xlsx`).
+**Reports**
+- **Dashboard**: total balance; balance per year, month and week; vacation left; sick days; overtime and hours short per week or month.
+- **Projects relative to working time**: stacked chart, shares, budget progress.
+- **Year calendar** with public holidays, school holidays, vacation and sick days.
+- **Export** to Excel (one sheet per month, or per project month) and as a backup file.
+- **Import** of existing spreadsheets (`.ods`, `.xlsx`).
 
-**Bedienung**
-- **Minimal-Ansicht**: nur das Wesentliche – große Uhr, runde Stempel-Knöpfe, voraussichtlicher Feierabend, Woche und Saldo.
-- **10 Designs** + „Automatisch“ (Hell/Dunkel des Systems), dezente Animationen (abschaltbar).
-- Einklappbare Seitenleiste, funktioniert auch am Handy-Bildschirm.
-- **Bundesland wählbar**: gesetzliche Feiertage aller 16 Länder (2000–2100) und Schulferien (aktualisierbar, manuell ergänzbar).
+**Usability**
+- **Minimal view**: just the essentials. It shows a big clock, round clock-in buttons, the expected end of your day, plus your week and balance.
+- **10 themes** plus “Automatic” (follows your system’s light/dark mode), with subtle animations you can switch off.
+- Collapsible sidebar that also works on phone screens.
+- **Selectable federal state**: public holidays of all 16 states (2000–2100) and school holidays (updatable and editable).
 
-**Sicherheit der Daten**
-- Jede Eingabe wird **sofort gespeichert** – es gibt keinen Speichern-Knopf.
-- **Automatische Sicherungen** mit Versionsverlauf; vor jedem Laden, Import oder Löschen wird der aktuelle Stand gesichert.
-- **Cloud-Sync** über den Ordner von OneDrive, Dropbox, Google Drive, Nextcloud …
-- **Verschlüsselung** (AES-256) für alles, was die App verlässt.
+**Data safety**
+- Every entry is **saved instantly**. There is no save button.
+- **Automatic backups** with version history. The current state is backed up before every load, import or delete.
+- **Cloud sync** via your OneDrive, Dropbox, Google Drive or Nextcloud folder.
+- **Encryption** (AES-256) for everything that leaves the app.
 
 ---
 
@@ -69,112 +74,120 @@ Fertig. Alles läuft offline; Feiertage bis 2100 und Schulferien aller Bundeslä
 
 | | |
 |---|---|
-| ![Dashboard hell](screenshots/dashboard-hell.png) **Dashboard** (Design „Hell“) | ![Monatsansicht](screenshots/monat.png) **Monatsansicht** (Design „Papier“) |
-| ![Projekte](screenshots/projekte.png) **Projekt-Auswertung** (Design „Ozean“) | ![Jahreskalender](screenshots/jahreskalender.png) **Jahreskalender** (Design „Wald“) |
-| ![Minimal](screenshots/minimal.png) **Minimal-Ansicht** | ![Minimal Neon](screenshots/minimal-neon.png) **Minimal-Ansicht** (Design „Neon“) |
-| ![Einrichtung](screenshots/einrichtung.png) **Einrichtungsassistent** | ![Cloud-Sync](screenshots/cloud-sync.png) **Cloud-Sync** |
+| ![Dashboard light](screenshots/en/dashboard-light.png) **Dashboard** (theme “Light”) | ![Month view](screenshots/en/month.png) **Month view** (theme “Paper”) |
+| ![Projects](screenshots/en/projects.png) **Project report** (theme “Ocean”) | ![Year calendar](screenshots/en/year-calendar.png) **Year calendar** (theme “Forest”) |
+| ![Minimal](screenshots/en/minimal.png) **Minimal view** | ![Minimal Neon](screenshots/en/minimal-neon.png) **Minimal view** (theme “Neon”) |
+| ![Setup](screenshots/en/setup.png) **Setup assistant** | ![Cloud sync](screenshots/en/cloud-sync.png) **Cloud sync** |
 
-**Alle 10 Designs**
+**All 10 themes**
 
-![Designs](screenshots/themes.png)
+![Themes](screenshots/en/themes.png)
 
-**Am Handy** (volle Ansicht und Minimal-Ansicht)
+**On a phone** (full view and minimal view)
 
-<img src="screenshots/handy.png" alt="Handy-Ansicht" width="520">
-
----
-
-## Cloud-Sync zwischen mehreren PCs
-
-Die App verbindet sich **nicht selbst** mit dem Internet. Stattdessen nutzt sie den Ordner, den dein Cloud-Programm ohnehin synchronisiert:
-
-1. Im Cloud-Ordner (OneDrive, Dropbox, Google Drive, Nextcloud, MagentaCLOUD …) einen Unterordner anlegen, z. B. `Arbeitszeit`.
-2. In der App: *Einstellungen → Cloud-Sync → „Cloud-Ordner wählen …“* (oder im Einrichtungsassistenten) und diesen Ordner wählen.
-3. Auf jedem weiteren PC denselben Ordner wählen – die Daten werden zusammengeführt.
-
-Die App legt dort `arbeitszeit-sync.json` und den Unterordner `Sicherungen/` ab. Der Abgleich läuft automatisch (eigene Änderungen nach wenigen Sekunden, fremde alle 30 Sekunden).
-Änderungen werden **pro Tag zusammengeführt**, nicht überschrieben. Vor jeder Übernahme wird gesichert, und wenn ein Abgleich viele Einträge löschen würde, fragt die App vorher nach.
-
-Kein Cloud-Dienst? Dann einen Ordner auf einem USB-Stick oder einer zweiten Festplatte wählen.
+<img src="screenshots/en/phone.png" alt="Phone view" width="520">
 
 ---
 
-## Datenschutz & Sicherheit
+## Cloud sync between several PCs
 
-- **Deine Daten bleiben bei dir**: Sie liegen im Browser deines PCs und – wenn gewählt – in deinem eigenen Cloud-Ordner. Es gibt keinen Server, kein Tracking, keine Werbung.
-- Die App geht nur ins Internet, wenn du in den Einstellungen ausdrücklich **„Kalenderdaten aktualisieren“** klickst (Schulferien von der [OpenHolidays API](https://www.openholidaysapi.org/)).
-- **Verschlüsselung (optional, empfohlen):** Mit einem Passwort werden Cloud-Datei, Sicherungsdateien und Exporte verschlüsselt (AES-256-GCM, PBKDF2-SHA-256 mit 600 000 Runden, nur die Web-Crypto-API des Browsers). Verschlüsselte Dateien enden auf `.enc`.
+The app **never connects to the internet by itself**. It uses the folder your cloud app already syncs:
 
-> ⚠ **Das Passwort kann niemand wiederherstellen.** Wer es vergisst, kann verschlüsselte Exporte, Sicherungen und die Cloud-Datei nicht mehr öffnen. Die App lässt das Passwort erst setzen, wenn du das bestätigt hast.
+1. Create a subfolder in your cloud folder (OneDrive, Dropbox, Google Drive, Nextcloud …), e.g. `Time tracking`.
+2. In the app, go to *Settings → Cloud sync → “Choose cloud folder …”* (or use the setup assistant) and select that folder.
+3. Choose the same folder on every other PC. The data is merged.
+
+The app stores `arbeitszeit-sync.json` and a subfolder `Sicherungen/` (backups) there. Syncing is automatic: your own changes go out after a few seconds, and changes from other devices are fetched every 30 seconds.
+Changes are **merged per day**, not overwritten. The app makes a backup before applying anything. If a sync would delete many entries, it asks first.
+
+No cloud service? Choose a folder on a USB stick or a second drive instead.
 
 ---
 
-## Browser
+## Privacy & security
 
-| Gerät / Browser | App | Abgleich mit anderen Geräten |
+- **Your data stays with you.** It lives in your PC’s browser and, if you choose one, in your own cloud folder. There is no server, no tracking and no advertising.
+- The app only goes online when you explicitly click **“Update calendar data”** in the settings. This fetches school holidays from the [OpenHolidays API](https://www.openholidaysapi.org/).
+- **Encryption (optional, recommended):** with a password, the cloud file, backup files and exports are encrypted. The app uses AES-256-GCM with PBKDF2-SHA-256 and 600,000 rounds, relying only on the browser’s Web Crypto API. Encrypted files end in `.enc`.
+
+> ⚠ **Nobody can recover the password.** If you forget it, encrypted exports, backups and the cloud file can no longer be opened. The app only sets the password after you confirm this.
+
+---
+
+## Browsers
+
+| Device / browser | App | Syncing with other devices |
 |---|---|---|
-| **Chrome, Edge** (Windows, Linux, Mac) | ✅ per Doppelklick | ✅ automatisch über den Cloud-Ordner |
-| **Safari am Mac** | ✅ | ✅ „Abgleich per Datei“ (ein Klick, siehe unten) |
-| Firefox, Brave | ✅ | ✅ „Abgleich per Datei“ |
-| **iPhone / iPad** | ✅ über die [Web-App](https://darkaivisions.github.io/arbeitszeit/) → *Teilen → Zum Home-Bildschirm* | ✅ „Abgleich per Datei“ |
+| **Chrome, Edge** (Windows, Linux, Mac) | ✅ by double-click | ✅ automatically via the cloud folder |
+| **Safari on Mac** | ✅ | ✅ “sync via file” (one click, see below) |
+| Firefox, Brave | ✅ | ✅ “sync via file” |
+| **iPhone / iPad** | ✅ via the [web app](https://darkaivisions.github.io/arbeitszeit/) → *Share → Add to Home Screen* | ✅ “sync via file” |
 
-### Apple-Geräte
+### Apple devices
 
-- **Mac:** Mit Chrome oder Edge funktioniert alles automatisch, auch mit **iCloud Drive**. Den Sync-Ordner im Finder per Rechtsklick auf **„Immer auf diesem Mac behalten“** stellen, sonst lagert macOS die Datei aus. Ein Doppelklick öffnet meist Safari: besser *Rechtsklick → Öffnen mit → Chrome*.
-- **Safari am Mac:** Safari erlaubt keinen dauerhaften Ordnerzugriff. Abgeglichen wird deshalb per Datei: *Einstellungen → Cloud-Sync → „Cloud-Datei abgleichen …“*, `arbeitszeit-sync.json` aus dem Cloud-Ordner wählen und die heruntergeladene Datei zurücklegen (alte ersetzen). Tipp: Safari → Einstellungen → Allgemein → „Speicherort für Downloads: Bei jedem Download fragen“. Erlaubt Safari einer per Doppelklick geöffneten Datei keinen Speicher, erklärt die App beim Start, was zu tun ist.
-- **iPhone / iPad:** Aus der Dateien-App geöffnet, zeigt iOS die Datei nur als Vorschau, ohne Speicher. Deshalb gibt es die [Web-App](https://darkaivisions.github.io/arbeitszeit/): in Safari öffnen → *Teilen → Zum Home-Bildschirm*. Sie läuft dann offline, und die Daten bleiben auf dem Gerät. Abgleich per Datei über *Teilen → In Dateien sichern*.
-- Tastenkürzel am Mac: **⌥M** (Minimal-Ansicht), **⌘B** (Seitenleiste).
+- **Mac:** With Chrome or Edge everything works automatically, including **iCloud Drive**. In Finder, right-click the sync folder and choose **“Keep Downloaded”**. Otherwise macOS may move the file out of local storage. Double-clicking usually opens Safari, so prefer *right-click → Open With → Chrome*.
+- **Safari on Mac:** Safari doesn’t allow permanent folder access, so it syncs via the file instead:
+  1. Go to *Settings → Cloud sync → “Sync cloud file …”*.
+  2. Choose `arbeitszeit-sync.json` from the cloud folder.
+  3. Put the downloaded file back, replacing the old one.
 
-Wer gar keinen Abgleich nutzt, hat die Daten **nur im Browser**. Browserdaten löschen oder ein neuer PC bedeutet dann Datenverlust – bitte regelmäßig über *Einstellungen → Kopie herunterladen* sichern.
+  Tip: in Safari, go to Settings → General and set “File download location” to “Ask for each download”. If Safari doesn’t allow storage for a double-clicked file, the app explains what to do on start-up.
+- **iPhone / iPad:** iOS opens files from the Files app only as a preview, without storage. That’s why there is a [web app](https://darkaivisions.github.io/arbeitszeit/): open it in Safari and choose *Share → Add to Home Screen*. It then works offline and your data stays on the device. To sync via file, use *Share → Save to Files*.
+- Mac shortcuts: **⌥M** toggles the minimal view and **⌘B** toggles the sidebar.
+
+If you don’t sync at all, your data exists **only in the browser**. Clearing browser data or switching to a new PC means losing it, so please back up regularly via *Settings → Download copy*.
 
 ---
 
-## Rechenregeln
+## Calculation rules
 
-| Tagesart | Soll | Ist |
+| Day type | Target | Actual |
 |---|---|---|
-| Arbeit | Wochentags-Soll (z. B. Mo–Do 8:00, Fr 7:00), an Feiertagen 0 | (Ende − Beginn) − Pause |
-| Urlaub, Krank, Krank mit Kind, Feiertag | Wochentags-Soll | = Soll (Saldo 0) |
-| Überstundenabbau | Wochentags-Soll | 0 (Saldo = −Soll) |
-| Frei (ohne Soll) | 0 | erfasste Zeit |
+| Work | Weekday target (e.g. Mon–Thu 8:00, Fri 7:00), 0 on public holidays | (end − start) − break |
+| Vacation, sick, sick (child), public holiday | Weekday target | = target (balance 0) |
+| Overtime reduction | Weekday target | 0 (balance = −target) |
+| Off (no target) | 0 | recorded time |
 
-- Vergangene Arbeitstage ohne Eintrag werden als „offen“ markiert und zählen nicht.
-- Der laufende Tag zählt erst nach „Gehen“ in den Saldo.
-- Arbeit an einem Feiertag ist komplett Plus.
-- Hinweise nach Arbeitszeitgesetz: Pause unter 30 min bei mehr als 6 h, unter 45 min bei mehr als 9 h, Arbeitszeit über 10 h.
+- Past working days without an entry are marked as “open” and don’t count.
+- The current day only counts towards the balance after you clock out.
+- Work on a public holiday counts entirely as overtime.
+- Working Hours Act hints appear for:
+  - a break under 30 min with more than 6 h of work,
+  - a break under 45 min with more than 9 h of work,
+  - working time over 10 h.
 
 ---
 
-## Tastenkürzel
+## Keyboard shortcuts
 
-| Kürzel | Funktion |
+| Shortcut | Action |
 |---|---|
-| `Alt` + `M` (Mac: `⌥` + `M`) | Minimal-Ansicht ein/aus |
-| `Strg` + `B` (Mac: `⌘` + `B`) | Seitenleiste ein-/ausklappen |
-| `Enter` | im Einrichtungsassistenten: weiter |
-| `Enter` / Pfeiltasten / `Tab` | im Projekt-Stundenzettel: zum nächsten Feld |
+| `Alt` + `M` (Mac: `⌥` + `M`) | Toggle minimal view |
+| `Ctrl` + `B` (Mac: `⌘` + `B`) | Collapse/expand sidebar |
+| `Enter` | Setup assistant: next step |
+| `Enter` / arrow keys / `Tab` | Project timesheet: move to the next field |
 
 ---
 
-## Häufige Fragen
+## FAQ
 
-**Wo sind meine Daten gespeichert?**
-Im Browser (IndexedDB) auf deinem PC – und zusätzlich in deinem Cloud-Ordner, wenn du einen gewählt hast.
+**Where is my data stored?**
+In the browser (IndexedDB) on your PC, and also in your cloud folder if you chose one.
 
-**Ich habe einen neuen PC. Wie bekomme ich meine Daten?**
-Mit Cloud-Sync: Datei öffnen, im Assistenten denselben Cloud-Ordner wählen. Ohne: auf dem alten PC *Kopie herunterladen*, auf dem neuen *Sicherungsdatei laden …*.
+**I have a new PC. How do I get my data?**
+With cloud sync, open the file and choose the same cloud folder in the assistant. Without cloud sync, use *Download copy* on the old PC and *Load backup file …* on the new one.
 
-**Ich habe mich vertippt / etwas gelöscht.**
-*Einstellungen → Speichern & Sicherungen*: jeden früheren Stand per Klick wiederherstellen.
+**I made a typo / deleted something.**
+Go to *Settings → Saving & backups* and restore any earlier state with one click.
 
-**Kann ich meine alte Excel-/LibreOffice-Tabelle übernehmen?**
-Ja – im Assistenten „Excel-/LibreOffice-Datei übernehmen“ oder unter *Einstellungen → Import aus Excel / LibreOffice*. Vorher wird automatisch gesichert.
+**Can I import my old Excel/LibreOffice spreadsheet?**
+Yes. Use “Import Excel/LibreOffice file” in the assistant or *Settings → Import from Excel / LibreOffice*. The app backs up the current state first. German comments such as “Urlaub” or “Krank” are recognised as day types.
 
-**Ersetzt die App eine offizielle Zeiterfassung meines Arbeitgebers?**
-Nein. Sie ist ein persönliches Werkzeug; maßgeblich sind die Vorgaben deines Arbeitgebers.
+**Does the app replace my employer’s official time recording?**
+No. It is a personal tool. Your employer’s rules always take precedence.
 
 ---
 
-## Lizenz
+## License
 
-[MIT](LICENSE) – frei nutzbar, veränderbar und weitergebbar, ohne Gewähr.
+[MIT](LICENSE): free to use, modify and share, without warranty.
